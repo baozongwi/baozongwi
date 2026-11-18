@@ -6,9 +6,6 @@ Red Team | Security Researcher | AI for security
 
 ## Experience
 
-QAX Z-Team internship
-2026.08 – present
-
 Chaitin Tech internship
 2026.03 – 2026.07
 
